@@ -12,3 +12,4 @@ Feedback
 Tasks for next weeks meeting
 ---
 * Take a step back and create workflow diagrams
+* Individual fifi-prototypes to then combine two days before meeting
