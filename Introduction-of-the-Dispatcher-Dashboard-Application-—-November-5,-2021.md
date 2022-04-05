@@ -9,3 +9,6 @@ Tasks for next meeting (given two weeks this time)
 ---
 * Dispatcher dashboard flowcharts and hifi prototype
 * Firebase introduction to our project
+* CI/CD Pipeline Tool Research
+* Fake Logs
+* Profile Page Update According to Hifi Design
