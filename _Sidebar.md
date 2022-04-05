@@ -8,3 +8,4 @@
 7. [HiFi Prototype — October 29, 2021](https://github.com/panli200/NG911/wiki/HiFi-Prototype-%E2%80%94-October-29,-2021)
 8. [Introduction of the Dispatcher Dashboard Application — November 5, 2021](https://github.com/panli200/NG911/wiki/Introduction-of-the-Dispatcher-Dashboard-Application-%E2%80%94-November-5,-2021)
 9. [The Dispatcher Dashboard Application — November 19, 2021](https://github.com/panli200/NG911/wiki/The-Dispatcher-Dashboard-Application-%E2%80%94-November-19,-2021)
+10. [Feature Discussions — November 26, 2021](https://github.com/panli200/NG911/wiki/Feature-Discussions-%E2%80%94-November-26,-2021)
