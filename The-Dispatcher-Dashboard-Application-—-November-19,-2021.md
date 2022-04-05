@@ -17,4 +17,4 @@ Feedback
 Tasks for next weeks meeting
 ---
 * At least one UI implementation on both SOS and Profile pages
-* More CI/CD Pipeline research
+* Introduce CI/CD Pipeline to project
