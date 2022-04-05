@@ -15,4 +15,4 @@ Feedback
 
 Tasks for next weeks meeting
 ---
-* Take a step back and create workflow diagrams
+* Implement gray areas in the pages
