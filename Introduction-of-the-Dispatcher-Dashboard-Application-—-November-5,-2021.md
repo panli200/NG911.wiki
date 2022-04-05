@@ -5,7 +5,7 @@ Feedback
 * An accompanying PSAP/Dispatcher dashboard application is needed that includes features such as map pinging, voice, SMS, video/audio call, and data. Maybe more.
 * Design a map shows the caller, bringing the window of the data the user is sending. Might be multiple calls at the same time. 
 
-Tasks for next weeks meeting
+Tasks for next meeting (given two weeks this time)
 ---
 * Dispatcher dashboard flowcharts and hifi prototype
 * Firebase introduction to our project
