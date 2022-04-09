@@ -11,3 +11,4 @@
 10. [Feature Discussions — November 26, 2021](https://github.com/panli200/NG911/wiki/Feature-Discussions-%E2%80%94-November-26,-2021)
 11. [Dispatcher Insight Featuring Lori Kolybaba — December 2, 2021](https://github.com/panli200/NG911/wiki/Dispatcher-Insight-Featuring-Lori-Kolybaba-%E2%80%94-December-2,-2021)
 12. [General Progress Update, User Story, and More Privacy Concern Talks — December 10, 2021](https://github.com/panli200/NG911/wiki/General-Progress-Update,-User-Story,-and-More-Privacy-Concern-Talks-—-December-10,-2021)
+13. [MVP Update and Needing Technical Support — December 21, 2021](https://github.com/panli200/NG911/wiki/MVP-Update-and-Needing-Technical-Support-—-December-21,-2021)
