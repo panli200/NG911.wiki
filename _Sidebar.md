@@ -19,3 +19,5 @@
 18. [Security & Encryption Talks — February 4, 2022](https://github.com/panli200/NG911/wiki/Security-&-Encryption-Talks-—-February-4,-2022)
 19. [General Progress Update, User Case Testing, and Containing Feature Creeps — February 11, 2022](https://github.com/panli200/NG911/wiki/General-Progress-Update,-User-Case-Testing,-and-Containing-Feature-Creeps-—-February-11,-2022)
 20. [Encrypted and Slow — February 18, 2022](https://github.com/panli200/NG911/wiki/Encrypted-and-Slow-—-February-18,-2022)
+21. [Back to the Purpose and Objective  — March 15, 2022](https://github.com/panli200/NG911/wiki/Back-to-the-Purpose-and-Objective--—-March-15,-2022)
+22. []()
