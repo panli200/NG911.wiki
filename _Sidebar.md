@@ -16,4 +16,4 @@
 15. [General Progress Update — January 21, 2022](https://github.com/panli200/NG911/wiki/General-Progress-Update-—-January-21,-2022)
 16. [First Bazaar Day — January 25, 2022](https://github.com/panli200/NG911/wiki/First-Bazaar-Day-—-January-25,-2022)
 17. [Feature Talks & Containing Creeps — January 28, 2022](https://github.com/panli200/NG911/wiki/Feature-Talks-&-Containing-Creeps-—-January-28,-2022)
-18. []()
+18. [Security & Encryption Talks — February 4, 2022](https://github.com/panli200/NG911/wiki/Security-&-Encryption-Talks-—-February-4,-2022)
