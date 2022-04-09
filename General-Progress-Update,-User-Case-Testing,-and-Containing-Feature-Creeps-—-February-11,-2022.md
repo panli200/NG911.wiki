@@ -18,5 +18,5 @@ Task lists for next weeks meeting
 * Implement encryption
 * Optimization
 * UI/UX
-* Automated testing
+* Automated/User testing
 * General bug fixing
