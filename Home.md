@@ -1,4 +1,5 @@
 Project Idea Version 2
+---
 Two applications to bring about more of the same inspiration that could have potentially come from our previous idea for the upcoming next generation 911 infrastructure in Canada around the year of 2024.
    1. [A mobile application for reporting emergencies](https://github.com/panli200/NG911/tree/main/sos_app#readme)
    2. [An emergency dashboard web application for responding to emergencies](https://github.com/panli200/NG911/tree/main/psap_dashboard#readme)
