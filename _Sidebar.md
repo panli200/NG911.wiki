@@ -14,3 +14,4 @@
 13. [MVP Update and Needing Technical Support — December 21, 2021](https://github.com/panli200/NG911/wiki/MVP-Update-and-Needing-Technical-Support-—-December-21,-2021)
 14. [Video Stream and More Features— January 14, 2022](https://github.com/panli200/NG911/wiki/Video-Stream-and-More-Features—-January-14,-2022)
 15. [General Progress Update — January 21, 2022](https://github.com/panli200/NG911/wiki/General-Progress-Update-—-January-21,-2022)
+16. [First Bazaar Day — January 25, 2022](https://github.com/panli200/NG911/wiki/First-Bazaar-Day-—-January-25,-2022)
