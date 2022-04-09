@@ -13,7 +13,7 @@ Feedback
 
 Task lists for next weeks meeting
 ---
-* Encryption
+* Research about encryption methods
 * Optimization
 * UI/UX
 * Automated testing
